@@ -120,7 +120,7 @@ function portableCopy(){
   root.querySelector('title').textContent=root.querySelector('h1').textContent+' — '+root.querySelector('.deck').textContent+' | '+root.querySelector('.author').textContent.trim();
   root.querySelector('meta[name="author"]').content=root.querySelector('.author').textContent.trim();
   const socialTitle = root.querySelector('meta[property="og:title"]');
-  if (socialTitle) socialTitle.content = root.querySelector('h1').textContent.trim() + ' — ' + root.querySelector('.author').textContent.trim();
+  if (socialTitle) socialTitle.content = root.querySelector('h1').textContent.trim() + '. ' + root.querySelector('.deck').textContent.trim() + '.';
   return root
 }
 let objectURL;
