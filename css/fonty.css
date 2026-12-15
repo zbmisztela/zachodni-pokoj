@@ -1,0 +1,9 @@
+/* Licencja i autorzy krojów w pliku ../fonty/OFL.txt */
+@font-face{font-family:"Antykwa";font-style:normal;font-weight:500;unicode-range:U+0000-00FF,U+2000-203A,U+2122,U+2212,U+20AC;font-display:swap;src:url(../fonty/eb-garamond-500-latin.woff2) format("woff2")}
+@font-face{font-family:"Antykwa";font-style:normal;font-weight:500;unicode-range:U+0100-024F;font-display:swap;src:url(../fonty/eb-garamond-500-latin-ext.woff2) format("woff2")}
+@font-face{font-family:"Antykwa";font-style:italic;font-weight:500;unicode-range:U+0000-00FF,U+2000-203A,U+2122,U+2212,U+20AC;font-display:swap;src:url(../fonty/eb-garamond-500-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Antykwa";font-style:italic;font-weight:500;unicode-range:U+0100-024F;font-display:swap;src:url(../fonty/eb-garamond-500-italic-latin-ext.woff2) format("woff2")}
+@font-face{font-family:"Antykwa";font-style:normal;font-weight:600;unicode-range:U+0000-00FF,U+2000-203A,U+2122,U+2212,U+20AC;font-display:swap;src:url(../fonty/eb-garamond-600-latin.woff2) format("woff2")}
+@font-face{font-family:"Antykwa";font-style:normal;font-weight:600;unicode-range:U+0100-024F;font-display:swap;src:url(../fonty/eb-garamond-600-latin-ext.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:600;font-style:normal;font-display:swap;src:url("../fonty/jetbrains-mono-600.woff") format("woff")}
+@font-face{font-family:"Zi";font-weight:400;font-style:normal;font-display:swap;src:url("../fonty/zi.woff") format("woff")}
