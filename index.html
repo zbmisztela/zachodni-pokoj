@@ -25,6 +25,13 @@
 <link rel="preload" href="fonty/eb-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonty.css">
 <link rel="stylesheet" href="css/strona.css">
+<style>
+article>p+p.pytanie {margin-top:.69rem;break-after:avoid}
+article>#wyjasnij, article>p+p.prosba {margin-block:0;break-before:avoid}
+article>#wyjasnij+p {margin-top:.81rem;break-after:avoid}
+article>p.prosba+p {margin-top:1.04rem}
+main>footer {margin-top:3.75rem}
+</style>
 <noscript><style>aside{visibility:visible;grid-template-rows:1fr}.cite{pointer-events:none}</style></noscript>
 </head>
 <body>
@@ -257,10 +264,10 @@
 <p data-edit>Turing zaproponował, by pytanie „Czy maszyny mogą myśleć?” zastąpić pytaniem o wynik gry w naśladownictwo. Pytający może prosić rozmówców o uzasadnienie odpowiedzi. Nie wymaga się jednak, by odtwarzali krok po kroku przebieg własnego myślenia. Chiński Pokój Searle’a podważa przekonanie, że sama skuteczność w takiej rozmowie wystarcza, by przypisać maszynie rozumienie.</p><cite data-edit>Alan M. Turing, <a href="https://doi.org/10.1093/mind/LIX.236.433" rel="noreferrer">„<i>Computing Machinery and Intelligence</i>”</a>, Mind, 1950.</cite>
 </div></div></aside>
 <p><span data-edit>Ale przecież możemy doskonale wiedzieć, z kim rozmawiamy. Możemy nawet rozumieć każde słowo odpowiedzi i wciąż się zastanawiać, czy nasz rozmówca zrozumiał pytanie.</span></p>
-<p><span data-edit>O co wtedy często prosimy?</span></p>
+<p class="pytanie"><span data-edit>O co wtedy często prosimy?</span></p>
 <p id="wyjasnij"><span data-edit>Wyjaśnij. Uzasadnij. Pokaż, że rozumiesz.</span></p>
-<p><span data-edit>Jak szybko przechodzimy od tej ostatniej prośby do innej.</span></p>
-<p><span data-edit>Pokaż, jak do tego doszedłeś.</span></p>
+<p><span data-edit>A chwilę później prosimy już o coś innego.</span></p>
+<p class="prosba"><span data-edit>Pokaż, jak do tego doszedłeś.</span></p>
 <p><span data-edit>I znów szukamy drogi.</span></p>
 <p><span data-edit>Można przecież wyjaśnić, co się z czym wiąże, i nie umieć odtworzyć drogi, która doprowadziła do dostrzeżenia tej zależności. Można też bezbłędnie powtórzyć wszystkie kroki i nadal nie dostrzec układu.</span></p>
 <p><span data-edit>Łatwo wtedy wziąć trudność w opisaniu drogi za brak rozumienia, a bezbłędny opis – za jego dowód.</span></p>
@@ -273,7 +280,7 @@
 <footer>
 <h2><span data-edit>O tekście</span> <span id="point" aria-hidden="true">•</span></h2>
 <p data-edit>Zachodni Pokój jest autorską propozycją odwrócenia eksperymentu myślowego Johna Searle’a.</p>
-<p data-edit>W pracy nad tekstem wykorzystano sztuczną inteligencję do formułowania myśli, redagowania kolejnych wersji eseju i dopracowywania języka. Ilustracje wygenerowano z jej pomocą według koncepcji autora.</p>
+<p data-edit>W pracy nad tekstem wykorzystano sztuczną inteligencję do testowania logiki i architektury wywodu, redagowania kolejnych wersji eseju i dopracowywania języka. Ilustracje wygenerowano z jej pomocą według koncepcji autora.</p>
 <p data-edit>Ten esej jest zaproszeniem do rozmowy, nie gotowym rozstrzygnięciem.</p>
 <p class="contact"><span data-edit>Kontakt</span> <a data-edit href="mailto:zb.misztela@gmail.com">zb.misztela@gmail.com</a></p>
 </footer>
